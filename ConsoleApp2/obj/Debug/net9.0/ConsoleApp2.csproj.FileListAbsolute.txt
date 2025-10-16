@@ -1,0 +1,14 @@
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.exe
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.deps.json
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.runtimeconfig.json
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.dll
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.pdb
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.GeneratedMSBuildEditorConfig.editorconfig
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.AssemblyInfoInputs.cache
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.AssemblyInfo.cs
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.csproj.CoreCompileInputs.cache
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.dll
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\refint\ConsoleApp2.dll
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.pdb
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.genruntimeconfig.cache
+G:\3\ИСРПО\Marychev_laba8\ConsoleApp2\obj\Debug\net9.0\ref\ConsoleApp2.dll
